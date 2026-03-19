@@ -1,0 +1,18 @@
+Design an end to end - B2B SaaS EdTech platform serving corporate tenants and independent learners.
+
+It offers three products: live classrooms, on-demand video courses with progress tracking, and tenant-scoped analytics dashboards.
+
+The design should cover these areas — multi-tenancy & data isolation, real-time streaming, progress tracking at scale, auth & RBAC, media storage & delivery, and reliability.
+
+The core theme through everything is strict tenant data isolation.
+
+
+You are expected to own the API layer and data layer end to end.
+
+Build a working implementation of the platform using any tools or AI assistants of your choice — Cursor, ChatGPT, GitHub Copilot, or otherwise.
+
+At the end, you should be able to:
+
+- Demo the product end to end, walking through its core flows
+- Explain the design decisions — why you structured it the way you did, what trade-offs you made, and how tenant isolation is maintained throughout
+- Test the major functionalities live by executing APIs directly (via Postman, cURL, or a similar tool)
